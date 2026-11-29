@@ -43,7 +43,7 @@ window.CLASSROOM_CONFIG = {
   // ═════════════════════════════════════════════
   // International format, no + or spaces. Leave "" to hide.
   supportWhatsappNumber: "2348033867642",
-  supportWhatsappMessage: "Hi, I just purchased the course. Please send me my Access Code and Telegram bot link.",
+  supportWhatsappMessage: "Hi, I just purchased AI OPPORTUNITY FINDER. Please send me the Telegram bot link to Access it.",
 
   // ═════════════════════════════════════════════
   // 6. BRAND NAME
