@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Software Architect Prompt Generator</title>
+  <meta name="description" content="Pick your project options and generate a ready-to-use Software Architect, Engineer and Project Manager master prompt." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="badge">AI-Powered Tool</span>
+      <div class="app-icon" aria-hidden="true">🏗️</div>
+      <h1 class="app-name">Software Architect Prompt Generator</h1>
+      <p class="tagline">Choose your project options, press Generate, and get a complete master prompt ready to paste into any AI assistant.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="card form-card" aria-labelledby="form-title">
+      <h2 id="form-title" class="card-title">Your project details</h2>
+      <p class="card-sub">Fields marked <span class="req">*</span> are required. Anything left blank tells the AI to recommend a sensible default.</p>
+
+      <form id="promptForm" novalidate>
+        <div class="grid">
+
+          <div class="field full">
+            <label for="projectName">Project name <span class="req">*</span></label>
+            <input type="text" id="projectName" name="projectName" placeholder="e.g. SchoolPay Manager" required maxlength="120" />
+            <small class="error" id="err-projectName"></small>
+          </div>
+
+          <div class="field">
+            <label for="projectType">Project type <span class="req">*</span></label>
+            <select id="projectType" name="projectType" required>
+              <option value="" selected disabled>Select a project type</option>
+              <option>AI-powered SaaS application</option>
+              <option>REST API / Backend service</option>
+              <option>CRM / Customer management system</option>
+              <option>School management system</option>
+              <option>Inventory management system</option>
+              <option>Authentication system</option>
+              <option>Payment verification system</option>
+              <option>Automation software</option>
+              <option>Marketing software</option>
+              <option>AI chatbot</option>
+              <option>Document processing application</option>
+              <option>Learning management system</option>
+              <option>Property management system</option>
+              <option>Complete web application</option>
+              <option value="__other">Other (describe it)</option>
+            </select>
+            <small class="error" id="err-projectType"></small>
+          </div>
+
+          <div class="field" id="otherTypeWrap" hidden>
+            <label for="otherType">Describe the project type <span class="req">*</span></label>
+            <input type="text" id="otherType" name="otherType" placeholder="e.g. Church management platform" maxlength="120" />
+            <small class="error" id="err-otherType"></small>
+          </div>
+
+          <div class="field full">
+            <label for="description">What will the software do?</label>
+            <textarea id="description" name="description" rows="3" placeholder="Describe what the software will do" maxlength="1500"></textarea>
+          </div>
+
+          <div class="field full">
+            <label for="problem">Real-life problem to solve</label>
+            <textarea id="problem" name="problem" rows="3" placeholder="Describe the problem your users face today" maxlength="1500"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="targetUsers">Target users</label>
+            <input type="text" id="targetUsers" name="targetUsers" placeholder="e.g. Private school owners" maxlength="200" />
+          </div>
+
+          <div class="field">
+            <label for="targetMarket">Target market</label>
+            <select id="targetMarket" name="targetMarket">
+              <option value="">Recommend one</option>
+              <option>Nigeria</option>
+              <option>Africa</option>
+              <option>Global</option>
+              <option>United States</option>
+              <option>United Kingdom</option>
+              <option>Europe</option>
+              <option>Asia</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="language">Programming language</label>
+            <select id="language" name="language">
+              <option value="">Recommend the best one</option>
+              <option>Python</option>
+              <option>JavaScript</option>
+              <option>TypeScript</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="pyFramework">Python framework</label>
+            <select id="pyFramework" name="pyFramework">
+              <option value="">Recommend one</option>
+              <option>FastAPI</option>
+              <option>Flask</option>
+              <option>Django</option>
+              <option>Python Workers</option>
+              <option>Not applicable</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="jsFramework">JavaScript / TypeScript framework</label>
+            <select id="jsFramework" name="jsFramework">
+              <option value="">Recommend one</option>
+              <option>Hono</option>
+              <option>Express</option>
+              <option>React</option>
+              <option>Next.js</option>
+              <option>Cloudflare Workers</option>
+              <option>Not applicable</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="frontend">Frontend</label>
+            <select id="frontend" name="frontend">
+              <option value="">Recommend one</option>
+              <option>HTML / CSS / JavaScript</option>
+              <option>React</option>
+              <option>Next.js</option>
+              <option>Vue</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="backend">Backend</label>
+            <select id="backend" name="backend">
+              <option value="">Choose the appropriate backend</option>
+              <option>Cloudflare Workers</option>
+              <option>Node.js / Express</option>
+              <option>Python / FastAPI</option>
+              <option>Python / Django</option>
+              <option>Serverless functions</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="database">Database</label>
+            <select id="database" name="database">
+              <option value="">Choose the appropriate database</option>
+              <option>Cloudflare D1</option>
+              <option>PostgreSQL</option>
+              <option>SQLite</option>
+              <option>MySQL</option>
+              <option>Supabase</option>
+              <option>Firebase</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="hosting">Hosting preference</label>
+            <select id="hosting" name="hosting">
+              <option>Zero-cost free-tier hosting first</option>
+              <option>Cloudflare (Pages + Workers)</option>
+              <option>Vercel</option>
+              <option>Render</option>
+              <option>Railway</option>
+              <option>VPS</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="businessModel">Business model</label>
+            <select id="businessModel" name="businessModel">
+              <option value="">Recommend one</option>
+              <option>Free</option>
+              <option>Freemium</option>
+              <option>Monthly subscription</option>
+              <option>Yearly subscription</option>
+              <option>Pay-per-use</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="experience">Your programming experience <span class="req">*</span></label>
+            <select id="experience" name="experience" required>
+              <option value="" selected disabled>Select your level</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+            <small class="error" id="err-experience"></small>
+          </div>
+
+          <div class="field full">
+            <label for="monetization">How will it make money?</label>
+            <textarea id="monetization" name="monetization" rows="2" placeholder="Describe how the software will generate revenue" maxlength="1000"></textarea>
+          </div>
+
+          <div class="field full">
+            <label for="additional">Additional requirements</label>
+            <textarea id="additional" name="additional" rows="2" placeholder="Add any special requirements" maxlength="1500"></textarea>
+          </div>
+
+        </div>
+
+        <button type="submit" class="btn-generate" id="generateBtn">
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="btn-label">Generate prompt</span>
+        </button>
+      </form>
+    </section>
+
+    <section class="card result-card" id="resultCard" hidden aria-live="polite">
+      <div class="result-head">
+        <h2 class="card-title">Your master prompt</h2>
+        <div class="result-actions">
+          <button type="button" class="btn-copy" id="copyBtn">Copy prompt</button>
+          <button type="button" class="btn-ghost" id="downloadBtn">Download .txt</button>
+        </div>
+      </div>
+      <p class="card-sub" id="resultMeta"></p>
+      <div id="resultBody" class="result-body"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Paste the generated prompt into your AI assistant, then work through it phase by phase.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
