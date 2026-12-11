@@ -38,16 +38,21 @@ window.CLASSROOM_CONFIG = {
   // Project Settings → Script Properties
   attributionSharedSecret: "VVoR^A,6Q#UGZ2>TO|$cxq9P.)+fV?jy",
 
-  // ═════════════════════════════════════════════
-  // 5. WHATSAPP SUPPORT (Optional)
-  // ═════════════════════════════════════════════
-  // International format, no + or spaces. Leave "" to hide.
-  supportWhatsappNumber: "2348033867642",
-  supportWhatsappMessage: "Hi, I just purchased AI AGENT CREATOR SYSTEM. Please send me the Telegram bot link to Access it.",
+// ═════════════════════════════════════════════
+// 5. WHATSAPP SUPPORT (Optional)
+// ═════════════════════════════════════════════
+// International format, no + or spaces. Leave "" to hide.
+supportWhatsappNumber: "2349033314886",
 
-  // ═════════════════════════════════════════════
-  // 6. BRAND NAME
-  // ═════════════════════════════════════════════
+// Message used on the PAID thank-you page (index-paid.html)
+supportWhatsappMessage: "Hi, I just purchased AI AGENT CREATOR SYSTEM. Please send me the Telegram bot link to Access it.",
+
+// Message used on the FREE guide page (index.html)
+// Falls back to supportWhatsappMessage if left empty.
+freeSupportWhatsappMessage: "Hi, I just purchased an AI Opportunity Finder for FREE. Please send me the Telegram bot link to Access it.",
+// ═════════════════════════════════════════════
+ // 6. BRAND NAME
+// ═════════════════════════════════════════════
   brandName: "AI Agent Creator System",
 
   // ═════════════════════════════════════════════
