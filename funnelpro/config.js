@@ -43,7 +43,7 @@ window.CLASSROOM_CONFIG = {
   // ═════════════════════════════════════════════
   // International format, no + or spaces. Leave "" to hide.
   supportWhatsappNumber: "2348033867642",
-  supportWhatsappMessage: "Hi, I just purchased AI OPPORTUNITY FINDER. Please send me the Telegram bot link to Access it.",
+  supportWhatsappMessage: "Hi, I just purchased AI AGENT CREATOR SYSTEM. Please send me the Telegram bot link to Access it.",
 
   // ═════════════════════════════════════════════
   // 6. BRAND NAME
@@ -54,7 +54,7 @@ window.CLASSROOM_CONFIG = {
   // 7. PRODUCT CONFIG (Required for auto-approve)
   // ═════════════════════════════════════════════
   productTier: "tier2",         // tier1 / tier2 / tier3 (or your custom ID)
-  productAmount: 1090,             // ⚠️ SET TO REAL PRICE (e.g. 1090)
+  productAmount: 2999,             // ⚠️ SET TO REAL PRICE (e.g. 1090)
   productCurrency: "NGN",       // ⚠️ SET TO REAL CURRENCY (NGN / USD / EUR / GBP)
   isFreeProduct: false,         // true for free products, false for paid
   fireLeadEvent: false,         // See matrix below
